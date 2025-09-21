@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎂 Happy Birthday, My Love 💐</h1>
+    <nav>
+      <a href="wishes.html">Wishes 💌</a>
+      <a href="gallery.html">Gallery 📸</a>
+      <a href="surprise.html">Surprise 🎁</a>
+    </nav>
+  </header>
+
+  <section class="slideshow">
+    <img class="slides" src="C:\Users\Pc\Documents\WhatsApp Image 2025-09-21 at 10.58.54_1c61f99e.jpg" alt="Her Photo 1">
+    <img class="slides" src="C:\Users\Pc\Documents\WhatsApp Image 2025-09-21 at 10.58.56_0d417ac6.jpg" alt="Her Photo 2">
+    <img class="slides" src="C:\Users\Pc\Documents\WhatsApp Image 2025-09-21 at 10.58.56_79ad0861.jpg" alt="Her Photo 3">
+  </section>
+
+  <footer>
+    <p>Made with ❤️ for [RADHA]</p>
+  </footer>
+
+  <script>
+    let index = 0;
+    showSlides();
+    function showSlides() {
+      let slides = document.getElementsByClassName("slides");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      index++;
+      if (index > slides.length) { index = 1 }
+      slides[index - 1].style.display = "block";
+      setTimeout(showSlides, 3000);
+    }
+  </script>
+</body>
+</html>
